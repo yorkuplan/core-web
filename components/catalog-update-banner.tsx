@@ -30,7 +30,7 @@ export function CatalogUpdateBanner() {
     <div
       role="status"
       aria-live="polite"
-      className="fixed bottom-4 left-4 z-50 max-w-[min(27rem,calc(100vw-2rem))] animate-in fade-in slide-in-from-bottom-2 duration-300"
+      className="fixed bottom-4 left-4 z-50 max-w-[min(30rem,calc(100vw-2rem))] animate-in fade-in slide-in-from-bottom-2 duration-300"
     >
       <div className="rounded-xl bg-primary p-4 text-primary-foreground shadow-2xl ring-4 ring-primary/20">
         <div className="flex items-start gap-3">
@@ -39,21 +39,24 @@ export function CatalogUpdateBanner() {
           </div>
           <div className="min-w-0 flex-1 space-y-1.5">
             <span className="inline-block rounded-full bg-primary-foreground px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-primary">
-              Updated
+              New
             </span>
-            <p className="text-base font-bold leading-tight">Course catalog updated!</p>
-            <p className="text-sm leading-snug text-primary-foreground/90">
-              200+ new offerings just landed, so you can plan your Winter semester with the latest courses.
-              Didn&apos;t find something before?{" "}
-              <Link href="/courses" onClick={dismiss} className="font-semibold underline underline-offset-2">
-                Search again
-              </Link>{" "}
-              or{" "}
-              <Link href="/contact" onClick={dismiss} className="font-semibold underline underline-offset-2">
-                reach out
-              </Link>
-              .
+            <p className="text-lg font-extrabold leading-tight">
+              <span className="text-xl">200+</span> new course offerings are live
             </p>
+            <div className="text-sm leading-snug text-primary-foreground/90">
+              <span className="mb-4 block text-base font-semibold text-primary-foreground">Winter catalog just got bigger!</span>
+              <div className="flex items-center gap-0.5 whitespace-nowrap text-[14.5px]">
+                <span>Didn&apos;t find your course?</span>
+              <Link
+                href="/contact"
+                onClick={dismiss}
+                className="ml-0.5 inline-flex whitespace-nowrap align-middle rounded-md border-2 border-primary-foreground/80 px-1.5 py-0.5 text-[10px] font-semibold text-primary-foreground shadow-[0_0_14px_rgba(255,255,255,0.35)] transition-colors hover:bg-primary-foreground/15"
+              >
+                Reach out to support
+              </Link>
+              </div>
+            </div>
           </div>
           <Button
             type="button"
