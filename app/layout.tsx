@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/next"
 import { ThemeProvider } from "@/components/theme-provider"
 import { CartProvider } from '@/components/cart-context'
 import { CartDock } from '@/components/cart-dock'
+import { CatalogUpdateBanner } from '@/components/catalog-update-banner'
 import { LayoutWrapper } from '@/components/layout-wrapper'
 import "./globals.css"
 
@@ -116,6 +117,7 @@ export default function RootLayout({
               {children}
             </LayoutWrapper>
             <CartDock />
+            <CatalogUpdateBanner />
           </CartProvider>
         </ThemeProvider>
         <Analytics />
